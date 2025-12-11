@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Reservation</title>
+</head>
+<body>
+
+<h2>Reservation Form</h2>
+
+<form th:action="@{/reservation/save}" method="post">
+
+    <input type="text" name="details" placeholder="Details" /><br><br>
+    <input type="text" name="ticketNumber" placeholder="Ticket Number" /><br><br>
+    <input type="text" name="date" placeholder="Date" /><br><br>
+
+    <h3>Customer</h3>
+    <input type="text" name="customer.address" placeholder="Address" /><br><br>
+    <input type="text" name="customer.details" placeholder="Customer Details" /><br><br>
+
+    <h3>Payment</h3>
+    <input type="text" name="payment.id" placeholder="Payment ID" /><br><br>
+    <input type="number" name="payment.amount" placeholder="Amount" /><br><br>
+    <input type="text" name="payment.date" placeholder="Payment Date" /><br><br>
+
+    <button type="submit">Save Reservation</button>
+</form>
+
+</body>
+</html>

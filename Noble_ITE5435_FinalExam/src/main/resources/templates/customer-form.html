@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Customer Form</title>
+</head>
+<body>
+
+<h2>Customer Details</h2>
+
+<form th:action="@{/customer/save}" method="post">
+
+    <label>Address:</label>
+    <input type="text" name="address" required /><br><br>
+
+    <label>Reservation:</label>
+    <input type="text" name="reservation" required /><br><br>
+
+    <label>Details:</label>
+    <input type="text" name="details" /><br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
